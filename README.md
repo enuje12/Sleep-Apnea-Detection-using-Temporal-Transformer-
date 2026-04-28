@@ -1,9 +1,10 @@
 # Sleep Apnea Detection using Temporal Transformer
 
 ## Overview
-This project implements a deep learning pipeline for sleep apnea detection using ECG signals from the PhysioNet Apnea-ECG dataset.
 
-The model uses HRV feature engineering combined with a Temporal Transformer to capture sequential patterns in heart rate dynamics.
+This project implements a sleep apnea detection system using ECG signals from the PhysioNet Apnea-ECG dataset. The pipeline extracts 9 heart rate variability HRV features from RR intervals on a per minute basis and constructs temporal sequences using a 10 minute sliding window.
+
+A Temporal Transformer model is used to capture sequential patterns in these HRV features for apnea classification. The system includes feature engineering, sequence modeling, class imbalance handling, and threshold based evaluation to optimize detection performance.
 
 ## Key Features
 - HRV feature extraction (time, frequency, entropy)
