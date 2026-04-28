@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+torch
+wfdb
+neurokit2
+matplotlib
+seaborn
+scipy
