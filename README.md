@@ -24,5 +24,21 @@ The model uses HRV feature engineering combined with a Temporal Transformer to c
 - Sensitivity: ~0.87
 
 ## How to Run
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/your-username/sleep-apnea-transformer.git
+cd sleep-apnea-transformer
+```
+### 2. Install dependencies
+```bash
 pip install -r requirements (1).txt
+```
+### 3. Download dataset
+
+-Download the PhysioNet Apnea-ECG dataset and place it inside a directory.
+-Update the dataset path in the code if needed.
+
+### 4. Run training
+
 python sleep_apnea_model.py
