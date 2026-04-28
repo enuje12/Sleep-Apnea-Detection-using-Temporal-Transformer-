@@ -36,9 +36,10 @@ pip install -r requirements (1).txt
 ```
 ### 3. Download dataset
 
--Download the PhysioNet Apnea-ECG dataset and place it inside a directory.
--Update the dataset path in the code if needed.
+- Download the PhysioNet Apnea-ECG dataset and place it inside a directory.
+- Update the dataset path in the code if needed.
 
 ### 4. Run training
-
+```bash
 python sleep_apnea_model.py
+```
